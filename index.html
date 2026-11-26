@@ -110,7 +110,7 @@ main.show{opacity:1}
 <div id="lock">
   <div class="lockbox">
     <div style="font-size:2rem">🌸</div>
-    <h1>For You, My Love</h1>
+    <h1>For You Dzilan</h1>
     <div class="sub">Masukkan kode rahasia</div>
     <div class="dots" id="dots"></div>
     <div class="pad" id="pad"></div>
@@ -140,14 +140,10 @@ main.show{opacity:1}
 
   <section>
     <h2>Memories</h2>
-    <p class="sub">Potongan cerita kita</p>
+    <p class="sub">Glimpse your photo </p>
     <div id="pols"></div>
   </section>
 
-  <section>
-    <h2>Memories We've Written Together</h2>
-    <div class="tl" id="tl"></div>
-  </section>
 
   <section>
     <h2>Playlist About You</h2>
@@ -205,24 +201,20 @@ const CFG = {
     "Bunga dari Real Madrid FC."
   ],
   letter: [
-    "Di hari spesialmu ini, aku mau kamu tahu: bisa bersama mu itu hadiah dari tuhan yang tak ternilai.",
+    "Di hari spesialmu ini, aku mau ngucapin selamat ulang tahun yang ke 19 tahun 🤍 .",
     "You're a perfect women. Caramu melihat dunia dengan penuh kebaikan membuat diriku ingin menjadi orang yang lebih baik.",
     "Terima kasih sudah jadi kamu, dengan semua keunikan jokes, kelucuan, dan semangat yang nggak pernah padam.",
     "Semoga semua doamu, semua proses mu, semua keinginan mu, cita-cita mu terkabul dan kebahagiaan mu berlipat ganda. You deserve something more beautiful life, Aamiin.",
     "<span class='ps'>God please dont give her sadness she is a good woman.</span>",
-    "12 Desember 2026,<br>— Jaya"
+    "12 Desember 2026 <br>— Jaya"
   ],
   photos: [   // taruh file di folder yang sama, mis. foto1.jpg. Kosongkan "src" kalau belum ada.
-    {src:"Foto1.jpg", cap:"First time we photoboth"},
-    {src:"Foto2.jpg", cap:"After photoboth"},
-    {src:"Foto3.jpg", cap:"Last time we took a photo together"}
+    {src:"Foto1.jpg", cap:"Syantik"},
+    {src:"Foto2.jpg", cap:"Imoet"},
+    {src:"Foto3.jpg", cap:"Lusyu"}
   ],
-  timeline: [
-    {d:"Awal cerita", t:"Pertama Kali Bertemu", p:"Hari itu dunia pelan-pelan berubah."},
-    {d:"Hari yang manis", t:"Main Pertama Kita", p:"Nggak ada rencana, tapi jadi kenangan terbaik."},
-    {d:"Sampai sekarang", t:"Masih Kamu", p:"Dan aku masih memilih kamu setiap hari."}
-  ],
-  songs: [   // file mp3 opsional. Kalau kosong, player tetap tampil tapi tanpa suara.
+  
+  songs: [   // file mp3 opsional. Kalau kosong, player tetap tampfil tapi tanpa suara.
     {t:"Shape Of My Heart", a:"Backstreet Boys", src:"Lagu1.mp3"},
     {t:"If I Had A Gun", a:"Noel Gallagher", src:"Lagu2.mp3"},
     {t:"Beautiful", a:"Bazzi", src:"Lagu3.mp3"}
@@ -231,7 +223,7 @@ const CFG = {
     "Kamu selalu dengerin aku tanpa menghakimi.",
     "Kamu bikin hal sederhana jadi spesial.",
     "Kamu berani jadi diri sendiri.",
-    "Pelukanmu itu tempat paling aman.",
+    "Kamu adalah energi bagi aku.",
     "Kamu ingat hal-hal kecil tentang aku.",
     "Kamu bikin aku ketawa di hari terburuk.",
     "Kamu baik, bahkan ke orang yang nggak tahu."
@@ -330,7 +322,7 @@ $('#finmsg').textContent = CFG.finale;
 })();
 
 /* letter */
-$('#letter').innerHTML = '<p><b>Temanku  '+CFG.name+',</b></p>' + CFG.letter.map(t=>'<p>'+t+'</p>').join('');
+$('#letter').innerHTML = '<p><b>  '+CFG.name+',</b></p>' + CFG.letter.map(t=>'<p>'+t+'</p>').join('');
 
 /* polaroids */
 $('#pols').innerHTML = CFG.photos.map(p =>
@@ -338,9 +330,6 @@ $('#pols').innerHTML = CFG.photos.map(p =>
 ).join('');
 
 /* timeline */
-$('#tl').innerHTML = CFG.timeline.map(e =>
-  `<div class="ev glass"><small>${e.d}</small><h3>${e.t}</h3><p>${e.p}</p></div>`
-).join('');
 
 /* music */
 (function(){
